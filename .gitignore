@@ -1,0 +1,25 @@
+# Gradle & Android Studio
+.gradle/
+.idea/
+.kotlin/
+*.iml
+local.properties
+build/
+*/build/
+*/*/build/
+captures/
+.cxx/
+
+# Android artifacts & signing
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+
+# OS & misc
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
